@@ -1,10 +1,11 @@
 module github.com/loft-sh/vcluster-hostpath-mapper
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/go-openapi/loads v0.22.0
 	github.com/loft-sh/vcluster v0.29.1
+	github.com/mitchellh/mapstructure v1.5.0
 	github.com/pkg/errors v0.9.1
 	github.com/spf13/cobra v1.9.1
 	gotest.tools v2.2.0+incompatible
@@ -99,7 +100,6 @@ require (
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
 	github.com/mitchellh/go-testing-interface v1.0.0 // indirect
 	github.com/mitchellh/go-wordwrap v1.0.1 // indirect
-	github.com/mitchellh/mapstructure v1.5.0 // indirect
 	github.com/moby/spdystream v0.5.0 // indirect
 	github.com/moby/term v0.5.2 // indirect
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect

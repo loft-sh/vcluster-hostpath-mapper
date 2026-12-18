@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM golang:1.26.10 as builder
+FROM golang:1.26.12 as builder
 
 WORKDIR /vcluster-hpm-dev
 ARG TARGETOS
